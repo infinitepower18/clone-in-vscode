@@ -12,13 +12,13 @@ The extension also supports other variations of VS Code such as VSCodium and Cur
 
 ## Download
 
-### Chrome, Vivaldi, Brave, Opera and ChatGPT Atlas
+### Chrome and other Chromium browsers
 
 [![image](https://user-images.githubusercontent.com/44692189/184990816-0e709ef1-d0d7-4539-b168-ef1880a62295.png)](https://chromewebstore.google.com/detail/clone-in-vs-code/bafggjdhleamglhfhbilngjelbnfblof)
 
 ### Microsoft Edge
 
-[![image](https://user-images.githubusercontent.com/44692189/185233057-155578e0-a7cd-46e6-a09e-767a1125b1b4.png)](https://microsoftedge.microsoft.com/addons/detail/idolkdgdllilclecodkncimdbmmclmje)
+<a href="https://microsoftedge.microsoft.com/addons/detail/idolkdgdllilclecodkncimdbmmclmje"><img width="221" alt="English_Get it from Microsoft Edge" src="https://github.com/user-attachments/assets/cc93b2f8-c58b-4334-a2fc-a3950c088c02" />
 
 ### Mozilla Firefox
 
