@@ -19,7 +19,11 @@
   "permissions": ["tabs", "storage"],
   "browser_specific_settings": {
     "gecko": {
-      "id": "{323a4b8a-6075-4094-8052-b73b01ab027a}"
+      "id": "{323a4b8a-6075-4094-8052-b73b01ab027a}",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "optional": ["none"]
+      }
     }
   },
   "action": {
